@@ -24,6 +24,24 @@ return {
 
   { "rcarriga/nvim-notify" },
 
+  {
+    "greggh/claude-code.nvim",
+    lazy = false,
+    dependencies = "nvim-lua/plenary.nvim",
+    config = function()
+      require("claude-code").setup()
+    end,
+    opts = {},
+  },
+
+  -- Typescript LSP, but faster
+  {
+    "pmizio/typescript-tools.nvim",
+    lazy = false,
+    dependencies = { "nvim-lua/plenary.nvim", "neovim/nvim-lspconfig" },
+    opts = {},
+  },
+
   -- test new blink
   -- { import = "nvchad.blink.lazyspec" },
 

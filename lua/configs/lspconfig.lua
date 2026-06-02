@@ -12,7 +12,7 @@ local servers = {
   -- Javascript/Typescript
   -- "biome",
   -- "ts_ls",
-  "vtsls",
+  -- "vtsls",
   -- Terraform
   "terraformls",
   "tflint",
